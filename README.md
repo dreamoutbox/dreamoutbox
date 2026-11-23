@@ -15,6 +15,7 @@ I develop on Linux (Ubuntu/Debian), use Docker for local development and deploym
 
 ## Projects
 
+- [minecraft-server-hosting-platform](https://github.com/dreamoutbox/minecraft-server-hosting-platform) — Minecraft Server Hosting Platform SaaS.
 - [go-pos](https://github.com/dreamoutbox/go-pos) — Point of sale system in Go with stock management and sales reporting.
 - [theater-seat-booking](https://github.com/dreamoutbox/theater-seat-booking) — Theater booking system written in Rust; includes a worker for booking handling and Stripe payment/refund support.
 - [java-apartment-management-system](https://github.com/dreamoutbox/java-apartment-management-system) — Spring Boot system with separate views for landlord/manager/accountant/technician/tenant; invoice/receipt generation with OpenPDF.
@@ -54,6 +55,8 @@ I develop on Linux (Ubuntu/Debian), use Docker for local development and deploym
 
 ## Demos & Experiments
 
+- [docker-android-test-2026](https://github.com/dreamoutbox/docker-android-test-2026) — build simple app .apk and run inside docker-android container.
+- [bevy_server_in_docker_poc](https://github.com/dreamoutbox/bevy_server_in_docker_poc) — POC: running simple bevy server inside Docker container.
 - [rust-load-plugins](https://github.com/dreamoutbox/rust-load-plugins) — POC: runtime plugin loading (like Minecraft server plugins).
 - [tls-server-client](https://github.com/dreamoutbox/tls-server-client) — Rust TLS server and client setup demo using Tokio.
 - [grpc-tls-example](https://github.com/dreamoutbox/grpc-tls-example) — Example setup for gRPC with TLS.
