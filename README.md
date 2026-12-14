@@ -37,6 +37,7 @@ I develop on Linux (Ubuntu/Debian), use Docker for local development and deploym
 - [dev-in-vps](https://github.com/dreamoutbox/dev-in-vps) — CLI to spin up VPS server for dev.
 - [json-log-parser](https://github.com/dreamoutbox/json-log-parser) — CLI for parsing verbose JSON logs using simple path syntax.
 - [rust_lldb_mcp](https://github.com/dreamoutbox/rust_lldb_mcp) — LLDB debugger MCP server (Rust).
+- [postgresql-raft-extension](https://github.com/dreamoutbox/postgresql-raft-extension) — PostgreSQL 18 extension with embed raft. no external DCS required.
 
 ---
 
