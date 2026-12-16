@@ -57,6 +57,7 @@ I develop on Linux (Ubuntu/Debian), use Docker for local development and deploym
 
 ## Demos & Experiments
 
+- [try_c](https://github.com/dreamoutbox/try_c) - learn C language.
 - [docker-android-test-2026](https://github.com/dreamoutbox/docker-android-test-2026) — build simple app .apk and run inside docker-android container.
 - [bevy_server_in_docker_poc](https://github.com/dreamoutbox/bevy_server_in_docker_poc) — POC: running simple bevy server inside Docker container.
 - [rust-load-plugins](https://github.com/dreamoutbox/rust-load-plugins) — POC: runtime plugin loading (like Minecraft server plugins).
