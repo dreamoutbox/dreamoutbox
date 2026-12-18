@@ -29,6 +29,7 @@ I develop on Linux (Ubuntu/Debian), use Docker for local development and deploym
 
 ## Tools
 
+- [click-to-code](https://github.com/dreamoutbox/click-to-code) - Click element in browser and open in VS Code.
 - [ksmith](https://github.com/dreamoutbox/ksmith) — CLI to easily deploy and manage Kafka cluster on Docker Swarm.
 - [crane](https://github.com/dreamoutbox/crane) — CLI deploy tool driven by a single TOML config; deploys to VPS, manages DB, backups, firewall, and DNS.
 - [pgvisor](https://github.com/dreamoutbox/pgvisor) — Friendly PostgreSQL cluster supervisor with web dashboard (Rust).
