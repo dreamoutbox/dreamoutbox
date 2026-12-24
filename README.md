@@ -62,6 +62,7 @@ I develop on Linux Ubuntu, use Docker for local development and deployment, and 
 - [try-kubernetes](https://github.com/dreamoutbox/try-kubernetes) - try Kubernetes
 - [setup_consul_2026](https://github.com/dreamoutbox/setup_consul_2026) - trying service mesh consul
 - [try-istio](https://github.com/dreamoutbox/try-istio) — Istio service mesh experiments.
+- [try-k8s-operator-helm](https://github.com/dreamoutbox/try-k8s-operator-helm) - create basic stateful K8s operator with Helm chart.
 - [try-kafka](https://github.com/dreamoutbox/try-kafka) - try Kafka with cluster setup.
 - [try-jenkins](https://github.com/dreamoutbox/try-jenkins) — Jenkins CI learning projects.
 - [try_caddy](https://github.com/dreamoutbox/try_caddy) — Reverse proxy experiments with Caddy.
