@@ -30,6 +30,9 @@ I develop on Linux Ubuntu, use Docker for local development and deployment, and 
 ## Tools
 
 - [click-to-code](https://github.com/dreamoutbox/click-to-code) - Click element in browser and open in VS Code.
+- [debug-as-code](https://github.com/dreamoutbox/debug-as-code) — Reproducible debug scripts with useful features.
+- [mydal](https://github.com/dreamoutbox/mydal) — Rust CLI wrapping OpenDAL to manage files across various storage backends.
+- [little-eye](https://github.com/dreamoutbox/little-eye) — Trace and replay user activity on the web.
 - [ksmith](https://github.com/dreamoutbox/ksmith) — CLI to easily deploy and manage Kafka cluster on Docker Swarm.
 - [crane](https://github.com/dreamoutbox/crane) — CLI deploy tool driven by a single TOML config; deploys to VPS, manages DB, backups, firewall, and DNS.
 - [pgvisor](https://github.com/dreamoutbox/pgvisor) — Friendly PostgreSQL cluster supervisor with web dashboard (Rust).
@@ -53,40 +56,67 @@ I develop on Linux Ubuntu, use Docker for local development and deployment, and 
 ## Libraries
 
 - [crontext](https://github.com/dreamoutbox/crontext) — Human language → CRON syntax parser.
+- [dreamwebkit](https://github.com/dreamoutbox/dreamwebkit) — Reusable Rust web building blocks.
+- [cf-socket-ssh](https://github.com/dreamoutbox/cf-socket-ssh) — Connect to SSH from Cloudflare Workers with `cloudflare:sockets`.
+- [go-stripe-kit](https://github.com/dreamoutbox/go-stripe-kit) — Go toolkit for Stripe integrations.
+- [go-authkit](https://github.com/dreamoutbox/go-authkit) — Authentication toolkit for Go.
 
 ---
 
 ## Demos & Experiments
 
-- [try-odoo](https://github.com/dreamoutbox/try-odoo) - learning Odoo.
-- [try-kubernetes](https://github.com/dreamoutbox/try-kubernetes) - try Kubernetes
-- [setup_consul_2026](https://github.com/dreamoutbox/setup_consul_2026) - trying service mesh consul
+### Kubernetes
+
+- [try-kubernetes](https://github.com/dreamoutbox/try-kubernetes) — Kubernetes experiments.
+- [try-k8s-operator-helm](https://github.com/dreamoutbox/try-k8s-operator-helm) — Stateful Kubernetes operator with a Helm chart.
+- [try-skaffold](https://github.com/dreamoutbox/try-skaffold) — Developing Kubernetes applications with Skaffold.
+- [k8s-go-retry-services](https://github.com/dreamoutbox/k8s-go-retry-services) — Kubernetes services in Go with retry and exponential backoff.
+
+### Infra
+
+- [setup_consul_2026](https://github.com/dreamoutbox/setup_consul_2026) — Consul service mesh setup.
 - [try-istio](https://github.com/dreamoutbox/try-istio) — Istio service mesh experiments.
-- [try-k8s-operator-helm](https://github.com/dreamoutbox/try-k8s-operator-helm) - create basic stateful K8s operator with Helm chart.
-- [try-kafka](https://github.com/dreamoutbox/try-kafka) - try Kafka with cluster setup.
+- [try-kafka](https://github.com/dreamoutbox/try-kafka) — Kafka cluster setup experiments.
 - [try-jenkins](https://github.com/dreamoutbox/try-jenkins) — Jenkins CI learning projects.
 - [try_caddy](https://github.com/dreamoutbox/try_caddy) — Reverse proxy experiments with Caddy.
-- [try-terraform-2026](https://github.com/dreamoutbox/try-terraform-2026) - my terraform playground
-- [try-headscale](https://github.com/dreamoutbox/try-headscale) — Experiments with self-hosting Headscale.
-- [try-skaffold](https://github.com/dreamoutbox/try-skaffold) - try develops Kubernetes application with Skaffold
-- [grpc-tls-example](https://github.com/dreamoutbox/grpc-tls-example) — Example setup for gRPC with TLS.
-- [try-blender-mcp](https://github.com/dreamoutbox/try-blender-mcp) - trying Blender MCP.
-- [try_c](https://github.com/dreamoutbox/try_c) - learn C language.
-- [docker-android-test-2026](https://github.com/dreamoutbox/docker-android-test-2026) — build simple app .apk and run inside docker-android container.
-- [bevy_server_in_docker_poc](https://github.com/dreamoutbox/bevy_server_in_docker_poc) — POC: running simple bevy server inside Docker container.
-- [rust-load-plugins](https://github.com/dreamoutbox/rust-load-plugins) — POC: runtime plugin loading (like Minecraft server plugins).
-- [tls-server-client](https://github.com/dreamoutbox/tls-server-client) — Rust TLS server and client setup demo using Tokio.
-- [k8s-go-retry-services](https://github.com/dreamoutbox/k8s-go-retry-services) — Kubernetes services written in Go with retry and exponential backoff.
-- [try-firecracker](https://github.com/dreamoutbox/try-firecracker) — Experiments with AWS Firecracker.
-- [docker-systemd-image](https://github.com/dreamoutbox/docker-systemd-image) — Testing script that uses systemd inside a Docker container.
-- [ssh-port-forwarding-from-vps-to-local-test](https://github.com/dreamoutbox/ssh-port-forwarding-from-vps-to-local-test) — Port forwarding from a VPS to access services from a local machine.
-- [block-game-2](https://github.com/dreamoutbox/block-game-2) — Demo Rust Bevy voxel block game running at around 100 FPS in the browser with WASM.
-- [learn_rust_debugger](https://github.com/dreamoutbox/learn_rust_debugger) — Learning resources for Rust debugging.
-- [try-opendal](https://github.com/dreamoutbox/try-opendal) — Try Rust OpenDAL for S3 and Dropbox.
-- [linux-kernel-build](https://github.com/dreamoutbox/linux-kernel-build) — Build Linux kernel + busybox, test in QEMU, export ISO.
-- [rust_release_workflow_example_2026](https://github.com/dreamoutbox/rust_release_workflow_example_2026) — GitHub Actions workflow for testing, building (sccache), and releasing Rust apps.
+- [try-terraform-2026](https://github.com/dreamoutbox/try-terraform-2026) — Terraform playground.
+- [try-headscale](https://github.com/dreamoutbox/try-headscale) — Self-hosted Headscale experiments.
+- [try-firecracker](https://github.com/dreamoutbox/try-firecracker) — AWS Firecracker experiments.
+- [docker-systemd-image](https://github.com/dreamoutbox/docker-systemd-image) — Testing `systemd` inside a Docker container.
+- [ssh-port-forwarding-from-vps-to-local-test](https://github.com/dreamoutbox/ssh-port-forwarding-from-vps-to-local-test) — Port forwarding from a VPS to access local services.
+- [rust_release_workflow_example_2026](https://github.com/dreamoutbox/rust_release_workflow_example_2026) — GitHub Actions workflow for testing, building with sccache, and releasing Rust apps.
+
+### Learning / Trying
+
+- [try-odoo](https://github.com/dreamoutbox/try-odoo) — Learning Odoo.
+- [try-blender-mcp](https://github.com/dreamoutbox/try-blender-mcp) — Trying Blender MCP.
+- [try_c](https://github.com/dreamoutbox/try_c) — Learning C.
+- [learn_rust_debugger](https://github.com/dreamoutbox/learn_rust_debugger) — Learning Rust debugging.
+- [try-opendal](https://github.com/dreamoutbox/try-opendal) — Trying Rust OpenDAL with S3 and Dropbox.
+- [learn_memory_2026](https://github.com/dreamoutbox/learn_memory_2026) — Learning how memory works.
+
+### Games / Bevy
+
+- [bevy_server_in_docker_poc](https://github.com/dreamoutbox/bevy_server_in_docker_poc) — POC running a simple Bevy server inside Docker.
+- [block-game-2](https://github.com/dreamoutbox/block-game-2) — Rust and Bevy voxel block game running around 100 FPS in the browser with WASM.
+
+### Low Level
+
+- [linux-kernel-build](https://github.com/dreamoutbox/linux-kernel-build) — Building the Linux kernel and BusyBox, testing in QEMU, and exporting an ISO.
+- [postgresql-tls-example](https://github.com/dreamoutbox/postgresql-tls-example) — PostgreSQL TLS configuration example.
+- [postgresql_wal_test](https://github.com/dreamoutbox/postgresql_wal_test) — PG18 WAL demo with backup, restore, and PITR.
+- [postgresql-raft-extension](https://github.com/dreamoutbox/postgresql-raft-extension) — PostgreSQL 18 extension embedding Raft without an external DCS.
 - [rust_my_mqtt](https://github.com/dreamoutbox/rust_my_mqtt) — MQTT-compatible server using OpenRaft for leadership.
-- [queue_server](https://github.com/dreamoutbox/queue_server) — Simple Kafka-like server in Rust with WAL and OpenRaft.
+- [queue_server](https://github.com/dreamoutbox/queue_server) — Kafka-like server in Rust with WAL and OpenRaft.
+
+### Experiment / Program / App / POC
+
+- [docker-android-test-2026](https://github.com/dreamoutbox/docker-android-test-2026) — Building a simple APK and running it in a Docker Android container.
+- [go-otel-example](https://github.com/dreamoutbox/go-otel-example) — Golang example with OpenTelemetry.
+- [dioxus-wasm-parallel](https://github.com/dreamoutbox/dioxus-wasm-parallel) — Heavy-compute Dioxus web demo using `wasm-bindgen-rayon` and web workers.
+- [grpc-tls-example](https://github.com/dreamoutbox/grpc-tls-example) — Example setup for gRPC with TLS.
+- [rust-load-plugins](https://github.com/dreamoutbox/rust-load-plugins) — POC runtime plugin loading similar to Minecraft server plugins.
+- [tls-server-client](https://github.com/dreamoutbox/tls-server-client) — Rust TLS server and client demo using Tokio.
 
 ---
 
