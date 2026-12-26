@@ -15,6 +15,7 @@ I develop on Linux Ubuntu, use Docker for local development and deployment, and 
 
 ## Projects
 
+- [docker-swarm-toolkit](https://github.com/dreamoutbox/docker-swarm-toolkit) - Ansible & scripts to setup Docker swarm on VPS servers with NFS.
 - [minecraft-server-hosting-platform](https://github.com/dreamoutbox/minecraft-server-hosting-platform) — Minecraft Server Hosting Platform SaaS.
 - [go-pos](https://github.com/dreamoutbox/go-pos) — Point of sale system in Go with stock management and sales reporting.
 - [theater-seat-booking](https://github.com/dreamoutbox/theater-seat-booking) — Theater booking system written in Rust; includes a worker for booking handling and Stripe payment/refund support.
