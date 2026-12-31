@@ -15,6 +15,8 @@ I develop on Linux Ubuntu, use Docker for local development and deployment, and 
 
 ## Projects
 
+- [Rustlingo](https://github.com/dreamoutbox/rustlingo) - Practice Rust daily multiple-choice quizzes on web.
+- [odoo_apartment_management](https://github.com/dreamoutbox/odoo_apartment_management) - Odoo 18 Apartment Management Module
 - [docker-swarm-toolkit](https://github.com/dreamoutbox/docker-swarm-toolkit) - Ansible & scripts to setup Docker swarm on VPS servers with NFS.
 - [minecraft-server-hosting-platform](https://github.com/dreamoutbox/minecraft-server-hosting-platform) — Minecraft Server Hosting Platform SaaS.
 - [go-pos](https://github.com/dreamoutbox/go-pos) — Point of sale system in Go with stock management and sales reporting.
